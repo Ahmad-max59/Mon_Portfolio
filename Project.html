@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projets — Mohamed Diop</title>
+  <link rel="shortcut icon" href="Favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="Style.css" />
+</head>
+
+<body>
+  <header>
+    <nav class="navigation">
+      <a href="index.html" class="nav-logo">MD.</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="About.html">À propos</a></li>
+        <li><a href="Project.html">Projets</a></li>
+        <li><a href="Blog.html">Blog</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <span class="section-label">Portfolio</span>
+    <h1>Mes projets</h1>
+    <p style="color: var(--muted); max-width: 620px; margin-bottom: 2.5rem;">Voici une sélection de projets réalisés
+      dans le cadre de mes cours et de mon apprentissage personnel.</p>
+
+    <form class="search-bar" role="search" action="#" method="get">
+      <input type="search" name="q" class="search-input" placeholder="Rechercher un projet (ex: HTML, CSS...)" />
+      <button type="submit" class="btn btn-primary">Rechercher</button>
+    </form>
+
+    <section class="projet">
+      <article class="projet1">
+        <div class="projet-img-wrapper"><img src="Class2.jpg" alt="TechEdu Africa" class="projet-img" /></div>
+        <div class="projet-body">
+          <h3>TechEdu Africa</h3>
+          <p>Plateforme fictive d'une école de technologie, conçue pour promouvoir l'apprentissage de l'informatique en
+            Afrique.</p>
+          <div class="projet-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span
+              class="tag">Design</span></div>
+          <p class="projet-section-label">Outils utilisés</p>
+          <ul class="projet-list">
+            <li>VS Code, CSS Gradient Generator</li>
+          </ul>
+          <p class="projet-section-label">Mon rôle</p>
+          <ul class="projet-list">
+            <li>Créer la structure HTML et les styles CSS</li>
+            <li>Concevoir une mise en page fluide</li>
+            <li>Intégrer des images et des liens</li>
+          </ul>
+        </div>
+      </article>
+      <article class="projet1">
+        <div class="projet-img-wrapper"><img src="top-view-wi-fi-router-with-laptop-vacuum-cleaner.jpg" alt="Réseaux"
+            class="projet-img" /></div>
+        <div class="projet-body">
+          <h3>Configuration Réseaux</h3>
+          <p>Exploration des bases de la configuration réseau avec Cisco Packet Tracer.</p>
+          <div class="projet-tags"><span class="tag">Cisco</span><span class="tag">Réseaux</span><span
+              class="tag">IP</span></div>
+          <p class="projet-section-label">Outils utilisés</p>
+          <ul class="projet-list">
+            <li>Cisco Packet Tracer</li>
+          </ul>
+          <p class="projet-section-label">Mon rôle</p>
+          <ul class="projet-list">
+            <li>Créer un réseau virtuel</li>
+            <li>Configurer les adresses IP</li>
+            <li>Tester la connectivité</li>
+          </ul>
+        </div>
+      </article>
+      <article class="projet1">
+        <div class="projet-img-wrapper"><img src="JavaScript.png.jpg" alt="JavaScript" class="projet-img" /></div>
+        <div class="projet-body">
+          <h3>Apprentissage JavaScript</h3>
+          <p>Projet autodidacte pour découvrir les bases du langage.</p>
+          <div class="projet-tags"><span class="tag">JavaScript</span><span class="tag">VS Code</span></div>
+          <p class="projet-section-label">Outils utilisés</p>
+          <ul class="projet-list">
+            <li>VS Code</li>
+          </ul>
+          <p class="projet-section-label">Mon rôle</p>
+          <ul class="projet-list">
+            <li>Apprendre les bases en autonomie</li>
+            <li>Expérimenter sur un mini-projet</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <div class="project-request">
+      <span class="section-label">Travaillons ensemble</span>
+      <h2>Décrire votre projet</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <div class="form-group"><label for="req-nom">Nom *</label><input type="text" id="req-nom" required /></div>
+          <div class="form-group"><label for="req-email">Email *</label><input type="email" id="req-email" required />
+          </div>
+        </div>
+        <div class="form-group"><label for="req-type">Type de projet *</label><select id="req-type" required>
+            <option value="">Choisir</option>
+            <option>Site vitrine</option>
+            <option>Portfolio</option>
+            <option>Landing page</option>
+          </select></div>
+        <div class="form-group"><label for="req-description">Description *</label><textarea id="req-description"
+            required></textarea></div>
+        <div class="checkbox-group"><input type="checkbox" id="req-conditions" required /><label
+            for="req-conditions">J'accepte l'utilisation de mes données.</label></div>
+        <button type="submit" class="submit-btn">Envoyer</button>
+      </form>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-inner"><span class="footer-copy">© 2025 Mohamed Diop</span>
+      <div class="footer-meta"><span>Création : mars 2025</span></div>
+    </div>
+  </footer>
+</body>
+
+</html>
